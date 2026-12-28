@@ -1,0 +1,1505 @@
+{
+  "元音": {
+    "total": 28,
+    "han": 28,
+    "strict": 5,
+    "script": 28,
+    "both": 28,
+    "cases": [
+      {
+        "ipa": "i",
+        "han": "伊",
+        "strict": true,
+        "script": "इ",
+        "roman": "i"
+      },
+      {
+        "ipa": "y",
+        "han": "伊",
+        "strict": false,
+        "script": "इ",
+        "roman": "i"
+      },
+      {
+        "ipa": "ɨ",
+        "han": "伊",
+        "strict": false,
+        "script": "इ",
+        "roman": "i"
+      },
+      {
+        "ipa": "ʉ",
+        "han": "憂",
+        "strict": false,
+        "script": "उ",
+        "roman": "u"
+      },
+      {
+        "ipa": "ɯ",
+        "han": "憂",
+        "strict": false,
+        "script": "उ",
+        "roman": "u"
+      },
+      {
+        "ipa": "u",
+        "han": "憂",
+        "strict": true,
+        "script": "उ",
+        "roman": "u"
+      },
+      {
+        "ipa": "ɪ",
+        "han": "伊",
+        "strict": false,
+        "script": "इ",
+        "roman": "i"
+      },
+      {
+        "ipa": "ʏ",
+        "han": "伊",
+        "strict": false,
+        "script": "इ",
+        "roman": "i"
+      },
+      {
+        "ipa": "ʊ",
+        "han": "憂",
+        "strict": false,
+        "script": "उ",
+        "roman": "u"
+      },
+      {
+        "ipa": "e",
+        "han": "伊",
+        "strict": true,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "ø",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "ɘ",
+        "han": "阿",
+        "strict": false,
+        "script": "अ",
+        "roman": "a"
+      },
+      {
+        "ipa": "ɵ",
+        "han": "歐",
+        "strict": false,
+        "script": "ओ",
+        "roman": "o"
+      },
+      {
+        "ipa": "ɤ",
+        "han": "歐",
+        "strict": false,
+        "script": "ओ",
+        "roman": "o"
+      },
+      {
+        "ipa": "o",
+        "han": "歐",
+        "strict": true,
+        "script": "ओ",
+        "roman": "o"
+      },
+      {
+        "ipa": "ə",
+        "han": "阿",
+        "strict": false,
+        "script": "अ",
+        "roman": "a"
+      },
+      {
+        "ipa": "ɛ",
+        "han": "阿",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "œ",
+        "han": "阿",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "ɜ",
+        "han": "阿",
+        "strict": false,
+        "script": "अ",
+        "roman": "a"
+      },
+      {
+        "ipa": "ɞ",
+        "han": "歐",
+        "strict": false,
+        "script": "ओ",
+        "roman": "o"
+      },
+      {
+        "ipa": "ʌ",
+        "han": "阿",
+        "strict": false,
+        "script": "अ",
+        "roman": "a"
+      },
+      {
+        "ipa": "ɔ",
+        "han": "歐",
+        "strict": false,
+        "script": "ओ",
+        "roman": "o"
+      },
+      {
+        "ipa": "æ",
+        "han": "阿",
+        "strict": false,
+        "script": "अ",
+        "roman": "a"
+      },
+      {
+        "ipa": "ɐ",
+        "han": "阿",
+        "strict": false,
+        "script": "अ",
+        "roman": "a"
+      },
+      {
+        "ipa": "a",
+        "han": "阿",
+        "strict": true,
+        "script": "अ",
+        "roman": "a"
+      },
+      {
+        "ipa": "ɶ",
+        "han": "阿",
+        "strict": false,
+        "script": "अ",
+        "roman": "a"
+      },
+      {
+        "ipa": "ɑ",
+        "han": "阿",
+        "strict": false,
+        "script": "आ",
+        "roman": "ā"
+      },
+      {
+        "ipa": "ɒ",
+        "han": "歐",
+        "strict": false,
+        "script": "ओ",
+        "roman": "o"
+      }
+    ]
+  },
+  "肺气流辅音": {
+    "total": 59,
+    "han": 59,
+    "strict": 15,
+    "script": 59,
+    "both": 59,
+    "cases": [
+      {
+        "ipa": "pa",
+        "han": "波",
+        "strict": false,
+        "script": "प",
+        "roman": "pa"
+      },
+      {
+        "ipa": "ba",
+        "han": "波",
+        "strict": true,
+        "script": "ब",
+        "roman": "ba"
+      },
+      {
+        "ipa": "ta",
+        "han": "多",
+        "strict": true,
+        "script": "त",
+        "roman": "ta"
+      },
+      {
+        "ipa": "da",
+        "han": "曇",
+        "strict": true,
+        "script": "द",
+        "roman": "da"
+      },
+      {
+        "ipa": "ʈa",
+        "han": "兜",
+        "strict": false,
+        "script": "ट",
+        "roman": "ṭa"
+      },
+      {
+        "ipa": "ɖa",
+        "han": "遲",
+        "strict": true,
+        "script": "ड",
+        "roman": "ḍa"
+      },
+      {
+        "ipa": "ca",
+        "han": "迦",
+        "strict": false,
+        "script": "क",
+        "roman": "ka"
+      },
+      {
+        "ipa": "ɟa",
+        "han": "伽",
+        "strict": false,
+        "script": "ग",
+        "roman": "ga"
+      },
+      {
+        "ipa": "ka",
+        "han": "迦",
+        "strict": true,
+        "script": "क",
+        "roman": "ka"
+      },
+      {
+        "ipa": "ɡa",
+        "han": "伽",
+        "strict": true,
+        "script": "ग",
+        "roman": "ga"
+      },
+      {
+        "ipa": "qa",
+        "han": "迦",
+        "strict": false,
+        "script": "क",
+        "roman": "ka"
+      },
+      {
+        "ipa": "ɢa",
+        "han": "伽",
+        "strict": false,
+        "script": "ग",
+        "roman": "ga"
+      },
+      {
+        "ipa": "ʔa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ma",
+        "han": "摩",
+        "strict": true,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ɱa",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "na",
+        "han": "那",
+        "strict": true,
+        "script": "न",
+        "roman": "na"
+      },
+      {
+        "ipa": "ɳa",
+        "han": "那",
+        "strict": true,
+        "script": "ण",
+        "roman": "ṇa"
+      },
+      {
+        "ipa": "ɲa",
+        "han": "那",
+        "strict": false,
+        "script": "ञ",
+        "roman": "ña"
+      },
+      {
+        "ipa": "ŋa",
+        "han": "那",
+        "strict": false,
+        "script": "ङ",
+        "roman": "ṅa"
+      },
+      {
+        "ipa": "ɴa",
+        "han": "那",
+        "strict": false,
+        "script": "न",
+        "roman": "na"
+      },
+      {
+        "ipa": "ʙa",
+        "han": "波",
+        "strict": false,
+        "script": "ब",
+        "roman": "ba"
+      },
+      {
+        "ipa": "ra",
+        "han": "羅",
+        "strict": true,
+        "script": "र",
+        "roman": "ra"
+      },
+      {
+        "ipa": "ʀa",
+        "han": "羅",
+        "strict": false,
+        "script": "र",
+        "roman": "ra"
+      },
+      {
+        "ipa": "ⱱa",
+        "han": "婆",
+        "strict": false,
+        "script": "व",
+        "roman": "va"
+      },
+      {
+        "ipa": "ɾa",
+        "han": "羅",
+        "strict": false,
+        "script": "र",
+        "roman": "ra"
+      },
+      {
+        "ipa": "ɽa",
+        "han": "羅",
+        "strict": false,
+        "script": "र",
+        "roman": "ra"
+      },
+      {
+        "ipa": "ɸa",
+        "han": "波",
+        "strict": false,
+        "script": "फ",
+        "roman": "pha"
+      },
+      {
+        "ipa": "βa",
+        "han": "婆",
+        "strict": false,
+        "script": "व",
+        "roman": "va"
+      },
+      {
+        "ipa": "fa",
+        "han": "婆",
+        "strict": false,
+        "script": "फ",
+        "roman": "pha"
+      },
+      {
+        "ipa": "va",
+        "han": "婆",
+        "strict": true,
+        "script": "व",
+        "roman": "va"
+      },
+      {
+        "ipa": "θa",
+        "han": "多",
+        "strict": false,
+        "script": "थ",
+        "roman": "tha"
+      },
+      {
+        "ipa": "ða",
+        "han": "曇",
+        "strict": false,
+        "script": "द",
+        "roman": "da"
+      },
+      {
+        "ipa": "sa",
+        "han": "沙",
+        "strict": true,
+        "script": "स",
+        "roman": "sa"
+      },
+      {
+        "ipa": "za",
+        "han": "沙",
+        "strict": false,
+        "script": "स",
+        "roman": "sa"
+      },
+      {
+        "ipa": "ʃa",
+        "han": "舍",
+        "strict": false,
+        "script": "श",
+        "roman": "śa"
+      },
+      {
+        "ipa": "ʒa",
+        "han": "耶",
+        "strict": false,
+        "script": "ज",
+        "roman": "ja"
+      },
+      {
+        "ipa": "ʂa",
+        "han": "裟",
+        "strict": false,
+        "script": "ष",
+        "roman": "ṣa"
+      },
+      {
+        "ipa": "ʐa",
+        "han": "耶",
+        "strict": false,
+        "script": "ज",
+        "roman": "ja"
+      },
+      {
+        "ipa": "ça",
+        "han": "舍",
+        "strict": false,
+        "script": "श",
+        "roman": "śa"
+      },
+      {
+        "ipa": "ʝa",
+        "han": "耶",
+        "strict": false,
+        "script": "य",
+        "roman": "ya"
+      },
+      {
+        "ipa": "xa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ɣa",
+        "han": "伽",
+        "strict": false,
+        "script": "ग",
+        "roman": "ga"
+      },
+      {
+        "ipa": "χa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ʁa",
+        "han": "羅",
+        "strict": false,
+        "script": "र",
+        "roman": "ra"
+      },
+      {
+        "ipa": "ħa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ʕa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ha",
+        "han": "訶",
+        "strict": true,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ɦa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ɬa",
+        "han": "羅",
+        "strict": false,
+        "script": "ल",
+        "roman": "la"
+      },
+      {
+        "ipa": "ɮa",
+        "han": "羅",
+        "strict": false,
+        "script": "ल",
+        "roman": "la"
+      },
+      {
+        "ipa": "ʋa",
+        "han": "婆",
+        "strict": false,
+        "script": "व",
+        "roman": "va"
+      },
+      {
+        "ipa": "ɹa",
+        "han": "羅",
+        "strict": false,
+        "script": "र",
+        "roman": "ra"
+      },
+      {
+        "ipa": "ɻa",
+        "han": "羅",
+        "strict": false,
+        "script": "र",
+        "roman": "ra"
+      },
+      {
+        "ipa": "ja",
+        "han": "耶",
+        "strict": true,
+        "script": "य",
+        "roman": "ya"
+      },
+      {
+        "ipa": "ɰa",
+        "han": "婆",
+        "strict": false,
+        "script": "व",
+        "roman": "va"
+      },
+      {
+        "ipa": "la",
+        "han": "羅",
+        "strict": true,
+        "script": "ल",
+        "roman": "la"
+      },
+      {
+        "ipa": "ɭa",
+        "han": "羅",
+        "strict": false,
+        "script": "ल",
+        "roman": "la"
+      },
+      {
+        "ipa": "ʎa",
+        "han": "羅",
+        "strict": false,
+        "script": "ल",
+        "roman": "la"
+      },
+      {
+        "ipa": "ʟa",
+        "han": "羅",
+        "strict": false,
+        "script": "ल",
+        "roman": "la"
+      }
+    ]
+  },
+  "非肺气流": {
+    "total": 14,
+    "han": 9,
+    "strict": 0,
+    "script": 9,
+    "both": 9,
+    "cases": [
+      {
+        "ipa": "ʘa",
+        "script": "",
+        "roman": "",
+        "error": "从「ʘa」起无法匹配，请修改读音或使用近似模式。"
+      },
+      {
+        "ipa": "ǀa",
+        "script": "",
+        "roman": "",
+        "error": "从「ǀa」起无法匹配，请修改读音或使用近似模式。"
+      },
+      {
+        "ipa": "ǃa",
+        "script": "",
+        "roman": "",
+        "error": "从「ǃa」起无法匹配，请修改读音或使用近似模式。"
+      },
+      {
+        "ipa": "ǂa",
+        "script": "",
+        "roman": "",
+        "error": "从「ǂa」起无法匹配，请修改读音或使用近似模式。"
+      },
+      {
+        "ipa": "ǁa",
+        "script": "",
+        "roman": "",
+        "error": "从「ǁa」起无法匹配，请修改读音或使用近似模式。"
+      },
+      {
+        "ipa": "ɓa",
+        "han": "波",
+        "strict": false,
+        "script": "ब",
+        "roman": "ba"
+      },
+      {
+        "ipa": "ɗa",
+        "han": "曇",
+        "strict": false,
+        "script": "द",
+        "roman": "da"
+      },
+      {
+        "ipa": "ʄa",
+        "han": "伽",
+        "strict": false,
+        "script": "ग",
+        "roman": "ga"
+      },
+      {
+        "ipa": "ɠa",
+        "han": "伽",
+        "strict": false,
+        "script": "ग",
+        "roman": "ga"
+      },
+      {
+        "ipa": "ʛa",
+        "han": "伽",
+        "strict": false,
+        "script": "ग",
+        "roman": "ga"
+      },
+      {
+        "ipa": "pʼa",
+        "han": "波",
+        "strict": false,
+        "script": "प",
+        "roman": "pa"
+      },
+      {
+        "ipa": "tʼa",
+        "han": "多",
+        "strict": false,
+        "script": "त",
+        "roman": "ta"
+      },
+      {
+        "ipa": "kʼa",
+        "han": "迦",
+        "strict": false,
+        "script": "क",
+        "roman": "ka"
+      },
+      {
+        "ipa": "sʼa",
+        "han": "沙",
+        "strict": false,
+        "script": "स",
+        "roman": "sa"
+      }
+    ]
+  },
+  "其他符号": {
+    "total": 13,
+    "han": 13,
+    "strict": 2,
+    "script": 13,
+    "both": 13,
+    "cases": [
+      {
+        "ipa": "ʍa",
+        "han": "婆",
+        "strict": false,
+        "script": "व",
+        "roman": "va"
+      },
+      {
+        "ipa": "wa",
+        "han": "婆",
+        "strict": false,
+        "script": "व",
+        "roman": "va"
+      },
+      {
+        "ipa": "ɥa",
+        "han": "耶",
+        "strict": false,
+        "script": "य",
+        "roman": "ya"
+      },
+      {
+        "ipa": "ʜa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ʢa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ʡa",
+        "han": "訶",
+        "strict": false,
+        "script": "ह",
+        "roman": "ha"
+      },
+      {
+        "ipa": "ɕa",
+        "han": "舍",
+        "strict": true,
+        "script": "श",
+        "roman": "śa"
+      },
+      {
+        "ipa": "ʑa",
+        "han": "耶",
+        "strict": false,
+        "script": "ज",
+        "roman": "ja"
+      },
+      {
+        "ipa": "ɺa",
+        "han": "羅",
+        "strict": false,
+        "script": "ल",
+        "roman": "la"
+      },
+      {
+        "ipa": "ɧa",
+        "han": "舍",
+        "strict": false,
+        "script": "श",
+        "roman": "śa"
+      },
+      {
+        "ipa": "k͡pa",
+        "han": "迦波",
+        "strict": false,
+        "script": "क्प",
+        "roman": "kpa"
+      },
+      {
+        "ipa": "t͡sa",
+        "han": "多沙",
+        "strict": false,
+        "script": "त्स",
+        "roman": "tsa"
+      },
+      {
+        "ipa": "t͜ʃa",
+        "han": "遮",
+        "strict": true,
+        "script": "च",
+        "roman": "ca"
+      }
+    ]
+  },
+  "附加符号": {
+    "total": 32,
+    "han": 32,
+    "strict": 0,
+    "script": 32,
+    "both": 32,
+    "cases": [
+      {
+        "ipa": "n̥",
+        "han": "那",
+        "strict": false,
+        "script": "न्",
+        "roman": "n"
+      },
+      {
+        "ipa": "d̥",
+        "han": "曇",
+        "strict": false,
+        "script": "द्",
+        "roman": "d"
+      },
+      {
+        "ipa": "s̬",
+        "han": "師",
+        "strict": false,
+        "script": "स्",
+        "roman": "s"
+      },
+      {
+        "ipa": "tʰ",
+        "han": "多",
+        "strict": false,
+        "script": "थ्",
+        "roman": "th"
+      },
+      {
+        "ipa": "ɔ̹",
+        "han": "歐",
+        "strict": false,
+        "script": "ओ",
+        "roman": "o"
+      },
+      {
+        "ipa": "ɔ̜",
+        "han": "歐",
+        "strict": false,
+        "script": "ओ",
+        "roman": "o"
+      },
+      {
+        "ipa": "u̟",
+        "han": "憂",
+        "strict": false,
+        "script": "उ",
+        "roman": "u"
+      },
+      {
+        "ipa": "e̠",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "ë",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "e̽",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "n̩",
+        "han": "安",
+        "strict": false,
+        "script": "अन्",
+        "roman": "an"
+      },
+      {
+        "ipa": "e̯",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "ə˞",
+        "han": "阿",
+        "strict": false,
+        "script": "अर्",
+        "roman": "ar"
+      },
+      {
+        "ipa": "b̤",
+        "han": "波",
+        "strict": false,
+        "script": "ब्",
+        "roman": "b"
+      },
+      {
+        "ipa": "b̰",
+        "han": "波",
+        "strict": false,
+        "script": "ब्",
+        "roman": "b"
+      },
+      {
+        "ipa": "t̼",
+        "han": "多",
+        "strict": false,
+        "script": "त्",
+        "roman": "t"
+      },
+      {
+        "ipa": "tʷ",
+        "han": "多婆",
+        "strict": false,
+        "script": "त्व्",
+        "roman": "tv"
+      },
+      {
+        "ipa": "tʲ",
+        "han": "多耶",
+        "strict": false,
+        "script": "त्य्",
+        "roman": "ty"
+      },
+      {
+        "ipa": "tˠ",
+        "han": "多",
+        "strict": false,
+        "script": "त्",
+        "roman": "t"
+      },
+      {
+        "ipa": "tˤ",
+        "han": "多",
+        "strict": false,
+        "script": "त्",
+        "roman": "t"
+      },
+      {
+        "ipa": "ɫ",
+        "han": "羅",
+        "strict": false,
+        "script": "ल्",
+        "roman": "l"
+      },
+      {
+        "ipa": "e̝",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "e̞",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "e̘",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "e̙",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "t̪",
+        "han": "多",
+        "strict": false,
+        "script": "त्",
+        "roman": "t"
+      },
+      {
+        "ipa": "t̺",
+        "han": "多",
+        "strict": false,
+        "script": "त्",
+        "roman": "t"
+      },
+      {
+        "ipa": "t̻",
+        "han": "多",
+        "strict": false,
+        "script": "त्",
+        "roman": "t"
+      },
+      {
+        "ipa": "ẽ",
+        "han": "伊",
+        "strict": false,
+        "script": "ए",
+        "roman": "e"
+      },
+      {
+        "ipa": "dⁿ",
+        "han": "曇那",
+        "strict": false,
+        "script": "द्न्",
+        "roman": "dn"
+      },
+      {
+        "ipa": "dˡ",
+        "han": "曇羅",
+        "strict": false,
+        "script": "द्ल्",
+        "roman": "dl"
+      },
+      {
+        "ipa": "d̚",
+        "han": "曇",
+        "strict": false,
+        "script": "द्",
+        "roman": "d"
+      }
+    ]
+  },
+  "韵律声调": {
+    "total": 33,
+    "han": 33,
+    "strict": 4,
+    "script": 33,
+    "both": 33,
+    "cases": [
+      {
+        "ipa": "ˈma",
+        "han": "摩",
+        "strict": true,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ˌma",
+        "han": "摩",
+        "strict": true,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "maː",
+        "han": "摩",
+        "strict": true,
+        "script": "मा",
+        "roman": "mā"
+      },
+      {
+        "ipa": "maˑ",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "mă",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma.ma",
+        "han": "摩摩",
+        "strict": true,
+        "script": "मम",
+        "roman": "mama"
+      },
+      {
+        "ipa": "ma|ma",
+        "han": "摩摩",
+        "strict": false,
+        "script": "मम",
+        "roman": "mama"
+      },
+      {
+        "ipa": "ma‖ma",
+        "han": "摩摩",
+        "strict": false,
+        "script": "मम",
+        "roman": "mama"
+      },
+      {
+        "ipa": "ma‿ma",
+        "han": "摩摩",
+        "strict": false,
+        "script": "मम",
+        "roman": "mama"
+      },
+      {
+        "ipa": "ma̋",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "má",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "mā",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "mà",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "mȁ",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "mǎ",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "mâ",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma᷄",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma᷅",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma᷈",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˥",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˦",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˧",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˨",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˩",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˩˥",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˥˩",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˦˥",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˩˨",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ma˧˦˧",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ꜜma",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "ꜛma",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "↗ma",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      },
+      {
+        "ipa": "↘ma",
+        "han": "摩",
+        "strict": false,
+        "script": "म",
+        "roman": "ma"
+      }
+    ]
+  },
+  "英语": {
+    "total": 12,
+    "han": 12,
+    "strict": 0,
+    "script": 12,
+    "both": 12,
+    "cases": [
+      {
+        "ipa": "ænˈθrɒp.ɪk",
+        "han": "安多樓毗迦",
+        "strict": false,
+        "script": "अन्थ्रोपिक्",
+        "roman": "anthropik"
+      },
+      {
+        "ipa": "/ˈwɜːd/",
+        "han": "曰",
+        "strict": false,
+        "script": "वाद्",
+        "roman": "vād"
+      },
+      {
+        "ipa": "[t͡ʃɒk]",
+        "han": "遮歐迦",
+        "strict": false,
+        "script": "चोक्",
+        "roman": "cok"
+      },
+      {
+        "ipa": "ˈbəʊt",
+        "han": "菩多",
+        "strict": false,
+        "script": "बोत्",
+        "roman": "bot"
+      },
+      {
+        "ipa": "ˈbɒt.l̩",
+        "han": "菩多羅",
+        "strict": false,
+        "script": "बोतल्",
+        "roman": "botal"
+      },
+      {
+        "ipa": "ˈbʌt.n̩",
+        "han": "波檀",
+        "strict": false,
+        "script": "बतन्",
+        "roman": "batan"
+      },
+      {
+        "ipa": "ˈbʌʔn̩",
+        "han": "波安",
+        "strict": false,
+        "script": "बअन्",
+        "roman": "baan"
+      },
+      {
+        "ipa": "ˈkæɾi",
+        "han": "迦利",
+        "strict": false,
+        "script": "करि",
+        "roman": "kari"
+      },
+      {
+        "ipa": "tɹæns.ˈfɔɹ.mɚ",
+        "han": "多羅那師布羅摩",
+        "strict": false,
+        "script": "त्रन्स्फोर्मर्",
+        "roman": "transphormar"
+      },
+      {
+        "ipa": "ˈɪŋ.ɡlɪʃ",
+        "han": "因伽梨師",
+        "strict": false,
+        "script": "इङ्ग्लिश्",
+        "roman": "iṅgliś"
+      },
+      {
+        "ipa": "ˈlɪt.ɫ̩",
+        "han": "梨多羅",
+        "strict": false,
+        "script": "लितल्",
+        "roman": "lital"
+      },
+      {
+        "ipa": "ˈɹɪð.m̩",
+        "han": "利檀",
+        "strict": false,
+        "script": "रिदम्",
+        "roman": "ridam"
+      }
+    ]
+  },
+  "其他语言": {
+    "total": 13,
+    "han": 13,
+    "strict": 2,
+    "script": 13,
+    "both": 13,
+    "cases": [
+      {
+        "ipa": "bʱikʂu",
+        "han": "比朱",
+        "strict": true,
+        "script": "भिक्षु",
+        "roman": "bhikṣu"
+      },
+      {
+        "ipa": "sɐ̃skr̩tɐ",
+        "han": "沙師迦多",
+        "strict": false,
+        "script": "सस्कृत",
+        "roman": "saskṛta"
+      },
+      {
+        "ipa": "ɕi",
+        "han": "師",
+        "strict": true,
+        "script": "शि",
+        "roman": "śi"
+      },
+      {
+        "ipa": "tɕi",
+        "han": "震",
+        "strict": false,
+        "script": "चि",
+        "roman": "ci"
+      },
+      {
+        "ipa": "ɸɯ",
+        "han": "福",
+        "strict": false,
+        "script": "फु",
+        "roman": "phu"
+      },
+      {
+        "ipa": "ɾa",
+        "han": "羅",
+        "strict": false,
+        "script": "र",
+        "roman": "ra"
+      },
+      {
+        "ipa": "ʁɔʒe",
+        "han": "樓祇",
+        "strict": false,
+        "script": "रोजे",
+        "roman": "roje"
+      },
+      {
+        "ipa": "ʃøn",
+        "han": "是",
+        "strict": false,
+        "script": "शेन्",
+        "roman": "śen"
+      },
+      {
+        "ipa": "ty",
+        "han": "坻",
+        "strict": false,
+        "script": "ति",
+        "roman": "ti"
+      },
+      {
+        "ipa": "ŋa",
+        "han": "那",
+        "strict": false,
+        "script": "ङ",
+        "roman": "ṅa"
+      },
+      {
+        "ipa": "xɑn",
+        "han": "漢",
+        "strict": false,
+        "script": "हान्",
+        "roman": "hān"
+      },
+      {
+        "ipa": "ɡʊə",
+        "han": "俱阿",
+        "strict": false,
+        "script": "गुअ",
+        "roman": "gua"
+      },
+      {
+        "ipa": "ʈʂʰa",
+        "han": "遮",
+        "strict": false,
+        "script": "छ",
+        "roman": "cha"
+      }
+    ]
+  },
+  "CMUdict": {
+    "total": 134945,
+    "han": 134945,
+    "strict": 497,
+    "script": 134945,
+    "both": 134945,
+    "issues": {}
+  }
+}

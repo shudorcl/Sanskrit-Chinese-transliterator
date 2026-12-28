@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>梵漢擬譯 · 後漢三國</title>
+<link rel="stylesheet" href="style.css">
+<header><b><i>音</i> 梵漢擬譯</b><nav><button id="home" class="on">拟译</button><button id="browse">对音谱</button><button id="compare">三译对读</button><button id="sources">语料库</button></nav></header>
+<main>
+<section id="tool">
+<div class="intro"><small>後漢三國　 /　公元 100 — 300 年</small><h1>循古音，譯新名</h1>
+<p>输入名字，查找早期译经师记录相近读音用过的字。</p></div>
+<form id="form">
+<div class="line"><select id="lang" aria-label="输入语种"><option value="ja">日语罗马字</option><option value="en">英语 · 美音</option><option value="sa">梵语 · IAST / 天城文</option><option value="ipa">国际音标</option></select>
+<input id="source" aria-label="原文" maxlength="70" value="Mika" autocomplete="off" spellcheck="false"><button class="primary">拟 译　→</button></div>
+<div class="line sub"><label for="ipa">IPA</label><input aria-label="编辑读音" id="ipa" placeholder="手动输入读音" spellcheck="false"><select id="variants" aria-label="词典读音" hidden></select><select id="mode" aria-label="匹配模式"><option>自然拟译</option><option>严格对音</option><option>补韵展开</option></select></div>
+<div class="line sub"><label for="range">选字</label><select id="range"><option value="table">原表限定</option><option value="enhanced" selected>古音增强</option><option value="free">自由拟音</option></select><span class="note" id="modeHint"></span></div>
+</form>
+<div id="samples">试一试　</div>
+<div id="scriptBox" aria-live="polite" hidden></div>
+<div id="ipaNote" class="note"></div>
+<div id="attested" hidden></div>
+<div id="result" aria-live="polite"></div>
+</section>
+<section id="catalog" hidden><h1>後漢三國梵漢對音譜</h1><p>1,016 条记录　·　508 种对音　·　441 种字头（含字组）</p>
+<input id="query" aria-label="检索对音谱" placeholder="输入字头、对音、译者或序号"><div id="matches"></div></section>
+<section id="parallel" hidden>
+<h1>維摩詰經 · 三译对读</h1>
+<p id="coverage"></p>
+<div id="verified"></div>
+<h2>段落共现</h2>
+<p>按梵文子串查找段落，再在三译中查找预设词。次数按段去重，可能包含意译或无关词。点开段号核对原文。</p>
+<input id="filter" aria-label="筛选三译" placeholder="梵文或汉字，如 bhikṣu、比丘">
+<div id="comparisons"></div>
+</section>
+<section id="archive" hidden>
+<h1>译例检索</h1>
+<p id="progress"></p>
+<div class="line evidence"><select id="scope" aria-label="来源"><option value="">全部来源</option><option value="paper">廖湘美论文</option><option value="lotus">法華經</option><option value="vimala">維摩詰經</option><option value="abhi">俱舍論七</option><option value="jsl29">俱舍論一</option></select><input id="searchAll" placeholder="输入梵文或汉字" aria-label="检索译例"></div>
+<p>论文正文 23 例与附录 76 例有重叠，列出主要译形。附录 ◎ 表示意译，方括号表示合璧词的意译部分。梵文按检索词头整理，异文详见原页。教大译例仅为快照选录，段落共现不自动用于拟译。</p>
+<div id="found"></div></section>
+<footer>据俞敏《後漢三國梵漢對音譜》 · <a href="http://www.kaom.net/sgy_fanhan.php">古音小镜</a>　/　<a href="CMU-LICENSE.txt">CMUdict</a><br>
+实验版 · 读音为简化转写，英语省略重音。拟译组合不代表佛经原词或汉字古音复原。</footer>
+</main>
+<script src="rows.js"></script><script src="words.js"></script><script src="engine.js"></script><script src="corpus-data.js"></script><script src="parallel.js"></script><script src="evidence.js"></script><script src="library.js"></script><script src="sanskrit.js"></script><script src="app.js"></script>
+</html>
